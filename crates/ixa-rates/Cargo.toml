@@ -1,0 +1,24 @@
+[package]
+name = "ixa-rates"
+version = "0.1.0"
+description = "Generalized rate / hazard functions for ixa-based epidemic simulations"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ixa.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+criterion.workspace = true
+rand_distr.workspace = true
+
+[[bench]]
+name = "hot_path"
+harness = false
+
+[[bench]]
+name = "storage_lookup"
+harness = false

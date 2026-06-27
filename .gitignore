@@ -1,0 +1,17 @@
+# Cargo build artifacts
+/target
+
+# rustfmt backups
+**/*.rs.bk
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+
+# Cargo.lock is committed: this workspace hosts binary tools and examples, so a
+# locked dependency set keeps builds reproducible. Delete this note (and add
+# `Cargo.lock` above) if it ever becomes a pure-library publish target.
